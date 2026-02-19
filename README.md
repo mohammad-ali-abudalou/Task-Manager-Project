@@ -1,7 +1,7 @@
 
 ---
 
-# Full-Stack Task Management System
+# Full-Stack Task Management System ( Spring Boot & React )
 
 A professional, modern, and secure **Full-Stack Application** built using **Spring Boot 3.4** for the backend and **React 19** with **Tailwind CSS v4** for the frontend. This system provides a seamless user experience for managing daily tasks with a robust security layer.
 
